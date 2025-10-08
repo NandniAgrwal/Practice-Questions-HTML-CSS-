@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5</title>
+    <style>
+        body{
+            justify-content:center;
+            display:flex;
+            height:50vh;
+        }
+        form{
+            background-color: azure;
+
+        }
+        input[type="submit"]{
+            background-color:blue;
+            color:white;
+            cursor:pointer;
+            margin:0 auto;
+            display: block;
+        }
+        input[type="submit"]:hover{
+            color:yellow;
+        }
+        input[type="text"],
+        input[type="email"]{
+            margin-bottom:20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h5>Create an HTML form with name, email, and submit button. Style it with CSS.</h5> -->
+    <form action="#">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter ypur email" required><br>
+
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>

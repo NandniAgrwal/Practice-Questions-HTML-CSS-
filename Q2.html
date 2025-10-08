@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2</title>
+    <style>
+        .container{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:10px;
+        }
+        .item{
+            background-color:azure;
+            text-align:center;
+            padding:20px;
+        }
+        @media(max-width:600px){
+            .container{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Write CSS code to create a responsive 3-column grid layout that becomes 1 column on small screens. -->
+    <div class="container">
+        <div class="item">Box1</div>
+        <div class="item">Box2</div>
+        <div class="item">Box3</div>
+    </div>
+</body>
+</html>
